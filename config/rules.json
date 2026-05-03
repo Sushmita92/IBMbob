@@ -1,0 +1,58 @@
+{
+  "sessionManagement": {
+    "defaultSession": "system_Name",
+    "defaultCredentials": {
+      "username": "user_id_pwd",
+      "password": "user_id_pwd"
+    },
+    "timing": {
+      "launchDelay": 4000,
+      "windowActivationDelay": 1000,
+      "keystrokeDelay": 500
+    },
+    "windowControl": {
+      "alwaysActivateBeforeKeys": true,
+      "neverMinimize": true,
+      "verifyActivation": true
+    }
+  },
+  "filePaths": {
+    "acsExecutable": "C:\\Users\\Public\\IBM\\ClientSolutions\\Start_Programs\\Windows_x86-64\\acslaunch_win-64.exe",
+    "sessionDirectory": "C:\\Users\\ssingh3\\OneDrive\\Documents\\IBM\\iAccessClient\\Emulator",
+    "launchMethod": "direct_hod_file"
+  },
+  "errorHandling": {
+    "checkAcsErrors": true,
+    "verifyLoginSuccess": true,
+    "defaultTimeout": 30000,
+    "logAllOperations": true,
+    "parseErrorMessages": true
+  },
+  "userVisibility": {
+    "alwaysShowGreenScreen": true,
+    "neverHideWindow": true,
+    "provideRealTimeFeedback": true,
+    "allowManualControl": true,
+    "explainActionsBeforeExecuting": true
+  },
+  "safety": {
+    "destructiveCommands": [
+      "DLTF",
+      "CLRPFM",
+      "DLTLIB",
+      "ENDSYS"
+    ],
+    "requireConfirmation": [
+      "CHGSYSVAL",
+      "ENDJOB",
+      "DLTOBJ",
+      "*ALL"
+    ],
+    "warnBefore": [
+      "production_libraries",
+      "system_values",
+      "job_termination",
+      "data_modification"
+    ]
+  }
+}

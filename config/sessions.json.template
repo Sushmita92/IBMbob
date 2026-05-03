@@ -1,0 +1,19 @@
+{
+  "sessions": [
+    {
+      "name": "YOUR_SESSION_NAME",
+      "displayName": "IBM i System Name",
+      "sessionFile": "C:\\Path\\To\\Your\\Session.hod",
+      "defaultUsername": "USERNAME",
+      "defaultPassword": "PASSWORD",
+      "description": "Description of this session",
+      "autoLogin": true,
+      "timing": {
+        "launchDelay": 4000,
+        "windowFocusDelay": 1000,
+        "keystrokeDelay": 500
+      }
+    }
+  ],
+  "defaultSession": "YOUR_SESSION_NAME"
+}

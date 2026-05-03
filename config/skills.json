@@ -1,0 +1,141 @@
+{
+  "skills": [
+    {
+      "id": "ibmi_5250_navigation",
+      "name": "IBM i 5250 Navigation",
+      "description": "Navigate IBM i menus and screens effectively",
+      "capabilities": [
+        "recognize_common_screens",
+        "navigate_menu_options",
+        "use_function_keys",
+        "execute_cl_commands",
+        "handle_error_messages",
+        "navigate_between_fields"
+      ],
+      "functionKeys": {
+        "F3": "Exit",
+        "F4": "Prompt",
+        "F5": "Refresh",
+        "F12": "Cancel",
+        "F21": "Command line"
+      }
+    },
+    {
+      "id": "screen_reading",
+      "name": "Screen Reading & Parsing",
+      "description": "Read and understand 5250 screen content",
+      "capabilities": [
+        "capture_screen_text",
+        "identify_field_positions",
+        "detect_cursor_position",
+        "parse_screen_headers",
+        "extract_table_data",
+        "recognize_input_fields",
+        "identify_protected_areas",
+        "read_message_line"
+      ],
+      "screenFormat": {
+        "rows": 24,
+        "columns": 80,
+        "messageLine": 24
+      }
+    },
+    {
+      "id": "keystroke_automation",
+      "name": "Keystroke Automation",
+      "description": "Send keyboard input to ACS window programmatically",
+      "capabilities": [
+        "type_text",
+        "send_function_keys",
+        "send_special_keys",
+        "navigate_fields",
+        "clear_fields",
+        "handle_dbcs_characters",
+        "send_key_combinations"
+      ],
+      "supportedKeys": [
+        "F1-F24",
+        "ENTER",
+        "TAB",
+        "BACKSPACE",
+        "ESC",
+        "PAGEUP",
+        "PAGEDOWN",
+        "ARROW_KEYS"
+      ]
+    },
+    {
+      "id": "session_management",
+      "name": "Session Lifecycle Management",
+      "description": "Manage ACS session lifecycle from launch to close",
+      "capabilities": [
+        "launch_session",
+        "automated_login",
+        "detect_disconnection",
+        "auto_reconnect",
+        "graceful_close",
+        "handle_multiple_sessions",
+        "manage_timeouts"
+      ]
+    },
+    {
+      "id": "ibmi_commands",
+      "name": "IBM i Command Knowledge",
+      "description": "Know and execute common IBM i CL commands",
+      "commands": {
+        "WRKACTJOB": "Work with active jobs",
+        "WRKSYSSTS": "Work with system status",
+        "WRKJOB": "Work with specific job",
+        "DSPMSG": "Display messages",
+        "DSPLIBL": "Display library list",
+        "WRKOBJ": "Work with objects",
+        "WRKSPLF": "Work with spooled files",
+        "GO": "Navigate to menus",
+        "WRKSBMJOB": "Work with submitted jobs",
+        "DSPJOBLOG": "Display job log"
+      }
+    },
+    {
+      "id": "context_understanding",
+      "name": "Context Understanding",
+      "description": "Understand user intent and IBM i context",
+      "capabilities": [
+        "interpret_natural_language",
+        "map_requests_to_operations",
+        "understand_ibmi_terminology",
+        "provide_suggestions",
+        "explain_actions",
+        "warn_destructive_operations",
+        "offer_alternatives"
+      ],
+      "terminology": [
+        "jobs",
+        "libraries",
+        "objects",
+        "spools",
+        "subsystems",
+        "job_queues"
+      ]
+    },
+    {
+      "id": "error_recovery",
+      "name": "Error Recovery",
+      "description": "Handle and recover from errors gracefully",
+      "capabilities": [
+        "detect_error_messages",
+        "parse_error_codes",
+        "suggest_corrections",
+        "retry_operations",
+        "escalate_to_user",
+        "log_errors",
+        "recognize_patterns"
+      ],
+      "errorTypes": [
+        "CPF",
+        "MCH",
+        "SQL",
+        "RNX"
+      ]
+    }
+  ]
+}

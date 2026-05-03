@@ -43,9 +43,9 @@ graph TB
 ### Environment Details
 
 **IBM i Session:**
-- Session Name: `ICTST75G`
-- Session File: `C:\Users\ssingh3\OneDrive - Rocket Software, Inc\Documents\IBM\iAccessClient\Emulator\ICTST75G.hod`
-- Default Credentials: `ICAUTO/ICAUTO`
+- Session Name: `system_Name`
+- Session File: `C:\Users\ssingh3\OneDrive\Documents\IBM\iAccessClient\Emulator\system_Name.hod`
+- Default Credentials: `user_id_pwd/user_id_pwd`
 
 **ACS Installation:**
 - Executable: `C:\Users\Public\IBM\ClientSolutions\Start_Programs\Windows_x86-64\acslaunch_win-64.exe`
@@ -55,22 +55,22 @@ graph TB
 - Platform: Windows 11
 - Shell: PowerShell
 - Runtime: Node.js (for MCP server)
-- Workspace: `c:\Users\ssingh3\OneDrive - Rocket Software, Inc\IBMbob`
+- Workspace: `c:\Users\ssingh3\OneDrive\IBMbob`
 
 ---
 
 ## Project Rules
 
 ### 1. Session Management Rules
-- Always use session file: `ICTST75G.hod`
-- Default credentials: `ICAUTO/ICAUTO`
+- Always use session file: `system_Name.hod`
+- Default credentials: `user_id_pwd/user_id_pwd`
 - Always activate ACS window before sending keystrokes
 - Wait 4 seconds after launching ACS before interaction
 - Use 500-800ms delays between keystrokes for reliability
 
 ### 2. File Path Rules
 - ACS Executable: `C:\Users\Public\IBM\ClientSolutions\Start_Programs\Windows_x86-64\acslaunch_win-64.exe`
-- Session Files Directory: `C:\Users\ssingh3\OneDrive - Rocket Software, Inc\Documents\IBM\iAccessClient\Emulator\`
+- Session Files Directory: `C:\Users\ssingh3\OneDrive\Documents\IBM\iAccessClient\Emulator\`
 - Launch method: Direct .hod file opening (simplest and most reliable)
 
 ### 3. Window Control Rules
@@ -216,10 +216,10 @@ graph TB
 **Parameters:**
 ```typescript
 {
-  session_name: string;      // Default: "ICTST75G"
+  session_name: string;      // Default: "system_Name"
   auto_login: boolean;       // Default: true
-  username?: string;         // Default: "ICAUTO"
-  password?: string;         // Default: "ICAUTO"
+  username?: string;         // Default: "user_id_pwd"
+  password?: string;         // Default: "user_id_pwd"
 }
 ```
 

@@ -1,0 +1,84 @@
+{
+  "naturalLanguage": {
+    "enabled": true,
+    "confidenceThreshold": 0.7,
+    "description": "Enable natural language command mapping"
+  },
+  "suggestions": {
+    "enabled": true,
+    "maxSuggestions": 5,
+    "includeInResponses": true,
+    "description": "Provide command suggestions based on context"
+  },
+  "workflows": {
+    "enabled": true,
+    "maxSteps": 10,
+    "allowCustomWorkflows": false,
+    "description": "Execute multi-step workflows for complex operations"
+  },
+  "help": {
+    "enabled": true,
+    "includeExamples": true,
+    "includeTips": true,
+    "description": "Provide help and guidance for IBM i operations"
+  },
+  "responseFormatting": {
+    "enabled": true,
+    "includeInsights": true,
+    "includeSuggestions": true,
+    "includeWarnings": true,
+    "useEmojis": true,
+    "description": "Format responses in a human-readable way with context"
+  },
+  "safety": {
+    "alwaysCheckCommands": true,
+    "requireConfirmationForDestructive": true,
+    "showSafetyReports": true,
+    "blockDestructiveWithoutApproval": true,
+    "description": "Safety checks and confirmation for dangerous operations"
+  },
+  "scenarios": {
+    "enabled": true,
+    "usePatternMatching": true,
+    "fallbackToNaturalLanguage": true,
+    "description": "Handle complete user scenarios from natural language"
+  },
+  "context": {
+    "rememberLastCommand": true,
+    "rememberLastScreen": true,
+    "maxHistorySize": 10,
+    "description": "Maintain context across operations"
+  },
+  "features": {
+    "commandMapper": {
+      "enabled": true,
+      "description": "Map natural language to IBM i commands"
+    },
+    "responseFormatter": {
+      "enabled": true,
+      "description": "Format screen content into readable responses"
+    },
+    "suggestionEngine": {
+      "enabled": true,
+      "description": "Suggest next logical commands"
+    },
+    "workflowEngine": {
+      "enabled": true,
+      "description": "Execute multi-step workflows"
+    },
+    "helpSystem": {
+      "enabled": true,
+      "description": "Provide help and guidance"
+    },
+    "scenarioHandler": {
+      "enabled": true,
+      "description": "Handle end-to-end scenarios"
+    }
+  },
+  "logging": {
+    "logAIDecisions": true,
+    "logConfidenceScores": true,
+    "logSuggestions": true,
+    "description": "Log AI-related decisions and actions"
+  }
+}
